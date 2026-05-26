@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web System Design & Development - Paul Adrian Paculanang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/web-system-design-development.css">
+</head>
+<body>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+
+<nav>
+  <a href="../index.html" class="nav-logo"><span>Paul</span>AP</a>
+  <a href="../index.html#projects" class="back-link">Back to Portfolio</a>
+</nav>
+
+<main>
+  <div class="eyebrow">Project Category</div>
+  <h1>Web System Design &amp; Development</h1>
+  <p class="intro">A focused collection of web system work, including Laravel Blade interface development and incident reporting workflow screens.</p>
+
+  <div class="project-grid">
+    <article class="project-card" onclick="openLightbox(this)">
+      <img src="../assets/images/projects/Screenshot%202026-05-15%20170924.png" alt="Incident Report System report new incident screen">
+      <div class="project-info">
+        <div class="project-label">Laravel · PHP · Form UI</div>
+        <div class="project-title">Incident Report System - Report New Incident Form</div>
+        <p class="project-desc">A structured incident submission screen with fields for severity, category, reporter details, and assignment.</p>
+      </div>
+    </article>
+
+    <article class="project-card" onclick="openLightbox(this)">
+      <img src="../assets/images/projects/Screenshot%202026-05-15%20170639.png" alt="Laravel Blade incident details code in VS Code">
+      <div class="project-info">
+        <div class="project-label">Laravel · Blade · VS Code</div>
+        <div class="project-title">Incident Report System - Blade Template Development</div>
+        <p class="project-desc">A Laravel Blade implementation view showing incident details, status badges, and navigation actions.</p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" type="button" aria-label="Close image">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<footer>© 2026 Paul Adrian Paculanang. Web System Design &amp; Development.</footer>
+
+<script>
+  function openLightbox(card) {
+    const img = card.querySelector('img');
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox-img').alt = img.alt;
+    document.getElementById('lightbox').classList.add('open');
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+</script>
+</body>
+</html>
